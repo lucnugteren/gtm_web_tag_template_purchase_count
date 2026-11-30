@@ -27,5 +27,7 @@ The template has no fields. Cookie name, one-year lifetime and `SameSite=Lax` ar
 - [User ID tag template](https://github.com/lucnugteren/gtm_web_tag_template_user_id) for external ID matching in Meta.
 - [Restore GCLID tag template](https://github.com/lucnugteren/gtm_web_tag_template_restore_gclid) for Safari-stripped click IDs.
 - [Profit Calculation variable template](https://github.com/lucnugteren/gtm_server_variable_template_profit) for more accurate profit tracking in server GTM.
+- [Identity Graph tag template](https://github.com/lucnugteren/gtm_server_tag_template_identity_graph) for a first-party user ID and touchpoints per channel in server GTM.
+- [Attribution Weight variable template](https://github.com/lucnugteren/gtm_server_variable_template_attribution_weight) to send each ad platform only its own share of a conversion.
 
 More at [lucnugteren.com/resources](https://lucnugteren.com/resources).
